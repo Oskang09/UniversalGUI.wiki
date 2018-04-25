@@ -9,4 +9,4 @@ For API currently only support java , i will add it support at Skript later.
 * Any features required
 * Any modules required
 
-Please post your review at **https://github.com/Oskang09/UniversalGUI/issues**
+Please post your problems at **https://github.com/Oskang09/UniversalGUI/issues**
