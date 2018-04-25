@@ -22,8 +22,8 @@ public class CustomSR extends ShopRequirement
     // remove(Player p) this will run after check(Player p) , 
     // player reached requirement and remove the requirement object from player
 
-    // For reading the config setting u able to use **this.configmap.get("node");**
-    // **configmap** is FileConfiguration.class
+    // For reading the config setting u able to use ( this.configmap.get("node"); )
+    // configmap is FileConfiguration.class
 }
 ```
 
@@ -46,7 +46,7 @@ public class CustomSR extends ShopReward
     public boolean add(Player p) { } 
     // add(Player p) is for giving rewards to player
 
-    // For reading the config setting u able to use **this.configmap.get("node");**
-    // **configmap** is FileConfiguration.class
+    // For reading the config setting u able to use ( this.configmap.get("node"); )
+    // configmap is FileConfiguration.class
 }
 ```
