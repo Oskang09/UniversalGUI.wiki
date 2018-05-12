@@ -2,7 +2,7 @@ Here an example shop.yml
 
 ```
 npc_id: 1  
-# Need plugins Citizens to work with this.  and the i will be the npc id.
+# Need plugins Citizens to work with this.  and the 1 will be the npc id.
 
 gui_rows: 6
 # The gui rows only can be 1 - 6.
